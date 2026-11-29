@@ -1,0 +1,13 @@
+name = "Just Enough Items (JEI)"
+filename = "jei-26.3-neoforge-31.14.0.72.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9207/610/jei-26.3-neoforge-31.14.0.72.jar"
+hash-format = "sha256"
+hash = "e57c6136045fc6442a1925fb3bc3cc504dee86d660dc909aed6d9112140c37a7"
+
+[update]
+[update.curseforge]
+file-id = 9207610
+project-id = 238222

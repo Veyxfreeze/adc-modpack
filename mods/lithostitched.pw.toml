@@ -1,0 +1,13 @@
+name = "Lithostitched"
+filename = "lithostitched-2.0.6-neoforge-26.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9154/967/lithostitched-2.0.6-neoforge-26.3.jar"
+hash-format = "sha256"
+hash = "88241e12586f8a04271b68c02300e1b02ec2c0098e3a0add879398a14c6e271d"
+
+[update]
+[update.curseforge]
+file-id = 9154967
+project-id = 936015

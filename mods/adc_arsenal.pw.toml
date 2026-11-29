@@ -1,0 +1,8 @@
+name = "Another Dungeon Crawler: Arsenal"
+filename = "adc_arsenal-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Veyxfreeze/adc-modpack/releases/download/v0.1.0/adc_arsenal-0.1.0.jar"
+hash-format = "sha256"
+hash = "ed0950af3d08c305d9f9b545ab3b8f94c91fd51300f0b602625331dcf2a266e4"

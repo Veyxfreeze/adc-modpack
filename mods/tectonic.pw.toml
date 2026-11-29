@@ -1,0 +1,13 @@
+name = "Tectonic"
+filename = "tectonic-3.0.31-neoforge-26.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8995/545/tectonic-3.0.31-neoforge-26.3.jar"
+hash-format = "sha256"
+hash = "bc1f65211108325ab09d950d72ca68da3005684a3837e79bfa5d92e18461605f"
+
+[update]
+[update.curseforge]
+file-id = 8995545
+project-id = 686836

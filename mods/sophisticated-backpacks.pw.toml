@@ -1,0 +1,13 @@
+name = "Sophisticated Backpacks"
+filename = "sophisticatedbackpacks-26.3-3.26.22.2260.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9692/530/sophisticatedbackpacks-26.3-3.26.22.2260.jar"
+hash-format = "sha256"
+hash = "2b76c260369c3ba9ca0910ffd674ff16020325aaf4fb1c10d10a2e1e5f80673c"
+
+[update]
+[update.curseforge]
+file-id = 9692530
+project-id = 422301

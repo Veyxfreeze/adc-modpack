@@ -1,0 +1,13 @@
+name = "Macaw's Doors"
+filename = "mcw-doors-1.1.5-mc26.3neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9007/650/mcw-doors-1.1.5-mc26.3neoforge.jar"
+hash-format = "sha256"
+hash = "0ceb84d6dddfada6a32be7a754d6f10c5d5f22776a44e5a4ab47268ca06c264e"
+
+[update]
+[update.curseforge]
+file-id = 9007650
+project-id = 378646

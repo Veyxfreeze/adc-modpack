@@ -1,0 +1,13 @@
+name = "CreativeCore"
+filename = "CreativeCore_NEOFORGE_v2.14.24_mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9301/675/CreativeCore_NEOFORGE_v2.14.24_mc26.3.jar"
+hash-format = "sha256"
+hash = "4194350aac2b58a0ce23d8ef13548e48d7ff5cb635defa816071f25a73f54402"
+
+[update]
+[update.curseforge]
+file-id = 9301675
+project-id = 257814

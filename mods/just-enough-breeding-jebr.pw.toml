@@ -1,0 +1,13 @@
+name = "Just Enough Breeding (JEBr)"
+filename = "justenoughbreeding-neoforge-26.3-3.4.1.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9120/22/justenoughbreeding-neoforge-26.3-3.4.1.jar"
+hash-format = "sha256"
+hash = "7a4fb5faa941bd757b91c3af3d39a3478d403d1ff1a4312cc8aa6f89c568a20f"
+
+[update]
+[update.curseforge]
+file-id = 9120022
+project-id = 899386

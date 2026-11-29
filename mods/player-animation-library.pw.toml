@@ -1,0 +1,13 @@
+name = "Player Animation Library"
+filename = "PlayerAnimationLibMerged-1.2.8+mc.26.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9080/979/PlayerAnimationLibMerged-1.2.8+mc.26.3.jar"
+hash-format = "sha256"
+hash = "7d0454a358cd86a1ec1a0054e335be6adb6da5b2844893c74226282b489d5409"
+
+[update]
+[update.curseforge]
+file-id = 9080979
+project-id = 1283899

@@ -1,0 +1,13 @@
+name = "Sodium"
+filename = "sodium-neoforge-0.9.3-beta.1+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9195/225/sodium-neoforge-0.9.3-beta.1+mc26.3.jar"
+hash-format = "sha256"
+hash = "2d6dc7b223f93ce5c5fcedbddacdeb175c1e65484a5bc115e954465aebc8291f"
+
+[update]
+[update.curseforge]
+file-id = 9195225
+project-id = 394468

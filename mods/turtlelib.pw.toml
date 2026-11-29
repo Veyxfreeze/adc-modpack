@@ -1,0 +1,13 @@
+name = "TurtleLib"
+filename = "TurtleLib_2.0.0_MC-26-3_NEOFORGE_26-3-0-76.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9237/344/TurtleLib_2.0.0_MC-26-3_NEOFORGE_26-3-0-76.jar"
+hash-format = "sha256"
+hash = "08dfcd561abe2a267a7fc4c32f688ecd1b2bb05e9315f0255b76d5d68fb4b2c6"
+
+[update]
+[update.curseforge]
+file-id = 9237344
+project-id = 1496271

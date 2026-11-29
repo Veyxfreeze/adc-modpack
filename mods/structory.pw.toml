@@ -1,0 +1,13 @@
+name = "Structory"
+filename = "Structory_26.3_v1.3.18+26.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8968/53/Structory_26.3_v1.3.18+26.3.jar"
+hash-format = "sha256"
+hash = "27f8a13e26c241448e4a5a821db2c2b017942d0103e01d099347c040144200a3"
+
+[update]
+[update.curseforge]
+file-id = 8968053
+project-id = 636540

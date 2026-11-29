@@ -1,0 +1,13 @@
+name = "Skin Layers 3D"
+filename = "skinlayers3d-neoforge-1.11.4-mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9243/682/skinlayers3d-neoforge-1.11.4-mc26.3.jar"
+hash-format = "sha256"
+hash = "c4e9cad7c759c024bc9a33d1c3c3ff953a0bb48a5f055b089a4284203242050d"
+
+[update]
+[update.curseforge]
+file-id = 9243682
+project-id = 521480

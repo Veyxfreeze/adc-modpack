@@ -1,0 +1,13 @@
+name = "Moog's Structure Lib (moogs_structures)"
+filename = "MoogsStructureLib-neoforge-26.3-3.4.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9047/187/MoogsStructureLib-neoforge-26.3-3.4.2.jar"
+hash-format = "sha256"
+hash = "bceee45c2cb518aacab91357136a2393335d27ba53454a9ff45a48fcf2006712"
+
+[update]
+[update.curseforge]
+file-id = 9047187
+project-id = 1337167

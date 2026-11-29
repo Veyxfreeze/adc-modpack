@@ -1,0 +1,13 @@
+name = "Macaw's Windows"
+filename = "mcw-windows-2.4.3-mc26.3neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9615/420/mcw-windows-2.4.3-mc26.3neoforge.jar"
+hash-format = "sha256"
+hash = "8410a35045a358170d7a11c859e50e1402b8ee41d0523f1c1e21daa8f352f922"
+
+[update]
+[update.curseforge]
+file-id = 9615420
+project-id = 363569

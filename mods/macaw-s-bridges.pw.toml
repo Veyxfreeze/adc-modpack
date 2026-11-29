@@ -1,0 +1,13 @@
+name = "Macaw's Bridges"
+filename = "mcw-bridges-3.1.2-mc26.3neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8959/854/mcw-bridges-3.1.2-mc26.3neoforge.jar"
+hash-format = "sha256"
+hash = "fd3e278e3d45b9af55e9c1816fc6256b750d453468bfcd2ee3bf270a8b940749"
+
+[update]
+[update.curseforge]
+file-id = 8959854
+project-id = 351725

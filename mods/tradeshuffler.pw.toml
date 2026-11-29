@@ -1,0 +1,13 @@
+name = "TradeShuffler"
+filename = "TradeShuffler_1.0.0_MC-26-3_NEOFORGE_26-3-0-76.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9238/460/TradeShuffler_1.0.0_MC-26-3_NEOFORGE_26-3-0-76.jar"
+hash-format = "sha256"
+hash = "d643702f2f1890de097f052e7e6b1b6d64af6ee4e8d566e17b2e62bda4173d55"
+
+[update]
+[update.curseforge]
+file-id = 9238460
+project-id = 1751921

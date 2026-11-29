@@ -1,0 +1,13 @@
+name = "Jade 🔍"
+filename = "Jade-mc26.3-NeoForge-26.3.5.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9042/207/Jade-mc26.3-NeoForge-26.3.5.jar"
+hash-format = "sha256"
+hash = "c981ed9ad46613d0805dd10a435190d92e6850a61df3c5f4f6d653e24ef0b712"
+
+[update]
+[update.curseforge]
+file-id = 9042207
+project-id = 324717

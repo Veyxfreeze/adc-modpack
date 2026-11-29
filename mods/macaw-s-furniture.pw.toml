@@ -1,0 +1,13 @@
+name = "Macaw's Furniture"
+filename = "mcw-furniture-3.4.2-mc26.3neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9007/573/mcw-furniture-3.4.2-mc26.3neoforge.jar"
+hash-format = "sha256"
+hash = "bce031ec39b9148054f1f0cb457ff1b4a9c1d4920b1d4f0327bc21be81d152e2"
+
+[update]
+[update.curseforge]
+file-id = 9007573
+project-id = 359540

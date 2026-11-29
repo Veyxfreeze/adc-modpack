@@ -1,0 +1,13 @@
+name = "Macaw's Roofs"
+filename = "mcw-roofs-2.3.3-mc26.3neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9007/606/mcw-roofs-2.3.3-mc26.3neoforge.jar"
+hash-format = "sha256"
+hash = "4795e0f0265719751996f7ec5bfeba5a506138e825875929cc91863cd650c5de"
+
+[update]
+[update.curseforge]
+file-id = 9007606
+project-id = 352039

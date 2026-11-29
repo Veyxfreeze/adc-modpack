@@ -1,0 +1,13 @@
+name = "Controlify (Controller support)"
+filename = "controlify-3.5.3+mc26.3-universal.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/8958/797/controlify-3.5.3+mc26.3-universal.jar"
+hash-format = "sha256"
+hash = "bc759f557d122079bb9078741065935bf3aa9bfd5e60b414e242633c0dded86a"
+
+[update]
+[update.curseforge]
+file-id = 8958797
+project-id = 835847

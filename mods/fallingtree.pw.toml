@@ -1,0 +1,13 @@
+name = "FallingTree"
+filename = "FallingTree-26.3-25.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9635/113/FallingTree-26.3-25.jar"
+hash-format = "sha256"
+hash = "c04074ed8055d34aa4668f2180587393e7637036e9d6046445ed3f15d51eb0ae"
+
+[update]
+[update.curseforge]
+file-id = 9635113
+project-id = 349559

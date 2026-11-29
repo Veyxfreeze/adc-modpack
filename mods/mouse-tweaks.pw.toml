@@ -1,0 +1,13 @@
+name = "Mouse Tweaks"
+filename = "MouseTweaks-neoforge-mc26.3-2.31.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/8890/228/MouseTweaks-neoforge-mc26.3-2.31.jar"
+hash-format = "sha256"
+hash = "e9ec08badec2e36f875a6b001b456284a40e337f6f224e85c7373770bce8103f"
+
+[update]
+[update.curseforge]
+file-id = 8890228
+project-id = 60089

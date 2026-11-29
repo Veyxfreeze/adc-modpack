@@ -1,0 +1,13 @@
+name = "Chunky (Forge/NeoForge)"
+filename = "Chunky-NeoForge-1.5.66.jar"
+side = "server"
+
+[download]
+url = "https://edge.forgecdn.net/files/9430/65/Chunky-NeoForge-1.5.66.jar"
+hash-format = "sha256"
+hash = "9f9303da0185fa0ae0e1d3f10a0f07b8d9e5a21e77931d4fc162dcc718a0ab4f"
+
+[update]
+[update.curseforge]
+file-id = 9430065
+project-id = 485681

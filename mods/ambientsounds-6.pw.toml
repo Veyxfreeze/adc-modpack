@@ -1,0 +1,13 @@
+name = "AmbientSounds 6"
+filename = "AmbientSounds_NEOFORGE_v6.3.11_mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9254/840/AmbientSounds_NEOFORGE_v6.3.11_mc26.3.jar"
+hash-format = "sha256"
+hash = "a49c67677aa5964ea5afbfb7613bbc8e01743399560f7b6d405cd2794d43d48d"
+
+[update]
+[update.curseforge]
+file-id = 9254840
+project-id = 254284

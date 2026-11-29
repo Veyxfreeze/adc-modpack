@@ -1,0 +1,13 @@
+name = "Lootr (Forge & NeoForge)"
+filename = "lootr-neoforge-26.3-1.25.42.124.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8987/243/lootr-neoforge-26.3-1.25.42.124.jar"
+hash-format = "sha256"
+hash = "ecdc2c692ce2450d24e8a5251668b6752d8afefdad40eb2838a943f8c6d217fe"
+
+[update]
+[update.curseforge]
+file-id = 8987243
+project-id = 361276

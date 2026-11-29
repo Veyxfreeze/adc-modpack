@@ -1,0 +1,13 @@
+name = "Macaw's Fences and Walls"
+filename = "mcw-fences-1.2.1-mc26.3neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9007/657/mcw-fences-1.2.1-mc26.3neoforge.jar"
+hash-format = "sha256"
+hash = "23e94693d0d3cfa6feada58013706cfbe0d275652a9c564b68360618e1dcdf7b"
+
+[update]
+[update.curseforge]
+file-id = 9007657
+project-id = 453925

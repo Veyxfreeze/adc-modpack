@@ -1,0 +1,13 @@
+name = "Munch - Eating & Drinking Animations"
+filename = "munch-neoforge-1.0.2+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9099/543/munch-neoforge-1.0.2+mc26.3.jar"
+hash-format = "sha256"
+hash = "68c05e66e565ca9d079d786e12815f5acd3a5eddd97eafe9ca12ec51284c7ed2"
+
+[update]
+[update.curseforge]
+file-id = 9099543
+project-id = 1729883

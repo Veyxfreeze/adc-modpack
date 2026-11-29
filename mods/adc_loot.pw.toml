@@ -1,0 +1,8 @@
+name = "Another Dungeon Crawler: Loot"
+filename = "adc_loot-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/Veyxfreeze/adc-modpack/releases/download/v0.1.0/adc_loot-0.1.0.jar"
+hash-format = "sha256"
+hash = "fa31e570ba4ff5a41aefb409b4b5f85302da94331d59c39fcb032aac64a6a39f"

@@ -1,0 +1,13 @@
+name = "Solas Shader"
+filename = "Solas Shader V3.8.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9184/339/Solas%20Shader%20V3.8.zip"
+hash-format = "sha256"
+hash = "492f96583ba1061d67cb8337a6b37b7b8669533bb08fe0bfc22938d56670b8b9"
+
+[update]
+[update.curseforge]
+file-id = 9184339
+project-id = 678384

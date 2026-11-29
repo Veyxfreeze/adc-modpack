@@ -1,0 +1,13 @@
+name = "Better Combat [Fabric & Forge]"
+filename = "bettercombat-neoforge-3.2.2+26.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/8906/530/bettercombat-neoforge-3.2.2+26.3.jar"
+hash-format = "sha256"
+hash = "633af208c681a51b83586925f6a70c2a4b947165394728daf0b5e8ed6bcb4da1"
+
+[update]
+[update.curseforge]
+file-id = 8906530
+project-id = 639842

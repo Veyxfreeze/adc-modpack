@@ -1,0 +1,13 @@
+name = "Punchy! - First person animations"
+filename = "punchy-3.2b-neoforge-26.3.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9575/810/punchy-3.2b-neoforge-26.3.jar"
+hash-format = "sha256"
+hash = "e306fb33eda46f1190c88711508cd00c513ad18d709c9df172af86097f84005f"
+
+[update]
+[update.curseforge]
+file-id = 9575810
+project-id = 1374153

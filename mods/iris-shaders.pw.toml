@@ -1,0 +1,13 @@
+name = "Iris Shaders"
+filename = "iris-neoforge-1.11.7+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/9015/109/iris-neoforge-1.11.7+mc26.3.jar"
+hash-format = "sha256"
+hash = "2260506334a17ac566ea30169ab491201208f55c1c7212bb987bc0c7c59a8d93"
+
+[update]
+[update.curseforge]
+file-id = 9015109
+project-id = 455508

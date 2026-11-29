@@ -1,0 +1,13 @@
+name = "Sophisticated Storage"
+filename = "sophisticatedstorage-26.3-1.5.134.2242.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9692/546/sophisticatedstorage-26.3-1.5.134.2242.jar"
+hash-format = "sha256"
+hash = "f2370e4947a7c76c00ff7289a9d974f70c0038ce1391d9156b295430572eea76"
+
+[update]
+[update.curseforge]
+file-id = 9692546
+project-id = 619320

@@ -1,0 +1,13 @@
+name = "ChoiceTheorem's Overhauled Village"
+filename = "neoforge-ctov-26-3-4.2.2b-dev-shadow.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9508/409/neoforge-ctov-26-3-4.2.2b-dev-shadow.jar"
+hash-format = "sha256"
+hash = "cd12a2aa012ab94aa50e7f9c517db63fee34663f7c88855ded3ab895add1c0ee"
+
+[update]
+[update.curseforge]
+file-id = 9508409
+project-id = 623908

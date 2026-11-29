@@ -1,0 +1,13 @@
+name = "Complementary Shaders - Reimagined"
+filename = "ComplementaryReimagined_r5.9.3.zip"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/8884/654/ComplementaryReimagined_r5.9.3.zip"
+hash-format = "sha256"
+hash = "fed6c879e732cf7fc7bc6570ebb1def43235aa7e96f62859fbdbdbfa0b484b38"
+
+[update]
+[update.curseforge]
+file-id = 8884654
+project-id = 627557

@@ -1,0 +1,13 @@
+name = "YetAnotherConfigLib"
+filename = "yet_another_config_lib_v3-3.9.7+26.3-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/8935/497/yet_another_config_lib_v3-3.9.7+26.3-neoforge.jar"
+hash-format = "sha256"
+hash = "6f7ab07ed3ad69636e15b4ec838cecd961513349b1d7f33604316ee82a8b020c"
+
+[update]
+[update.curseforge]
+file-id = 8935497
+project-id = 667299
