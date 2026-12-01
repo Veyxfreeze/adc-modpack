@@ -1,8 +1,8 @@
 name = "Another Dungeon Crawler: Bestiary"
-filename = "adc_bestiary-0.1.0.jar"
+filename = "adc_bestiary-0.1.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Veyxfreeze/adc-modpack/releases/download/v0.1.0/adc_bestiary-0.1.0.jar"
+url = "https://github.com/Veyxfreeze/adc-modpack/releases/download/v0.1.1/adc_bestiary-0.1.1.jar"
 hash-format = "sha256"
-hash = "5e525d64b11ccb7a5b4f12087e9fb93ef71298fe310a876a0445ef2a690efd43"
+hash = "60f4f6ee4685a156af58723a118b11c4472cd4c28e70c01a8c5f5e993426545c"

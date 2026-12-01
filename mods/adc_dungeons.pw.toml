@@ -1,8 +1,8 @@
 name = "Another Dungeon Crawler: Dungeons"
-filename = "adc_dungeons-0.1.0.jar"
+filename = "adc_dungeons-0.1.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Veyxfreeze/adc-modpack/releases/download/v0.1.0/adc_dungeons-0.1.0.jar"
+url = "https://github.com/Veyxfreeze/adc-modpack/releases/download/v0.1.1/adc_dungeons-0.1.1.jar"
 hash-format = "sha256"
-hash = "ae62997dcf78710fdb6b2b292dd9f45259440edb50302a01ea37b76a2c83036a"
+hash = "8afcce4bfc0635d38488bd7ebe62acf5bb21bc8dcb24eff8a8f36eb1a79ae66f"

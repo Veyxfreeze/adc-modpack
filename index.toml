@@ -2,32 +2,32 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/adc_arsenal.pw.toml"
-hash = "35e665f8fd77f3fbb903f66e8c02cac90c979303e921a3fcd40e41b75a918da7"
+hash = "1a2eda16f9e90c172663fc1a93179f73fa4c870998c1a4a6889a4d9dfe63f720"
 metafile = true
 
 [[files]]
 file = "mods/adc_bestiary.pw.toml"
-hash = "38fccf24cc33ba962081e525156e7aa45b22026adfb88270fff9687c44151825"
+hash = "689b4c9505ebe8178670ce8cb01cac230b2c287a1b333820c87c01f7f9739db4"
 metafile = true
 
 [[files]]
 file = "mods/adc_character.pw.toml"
-hash = "8c9037177fbd1939bd3c2683d365ea66572472de828db3a6beeeeb4dc0f8190a"
+hash = "171851e847cf16cbf376bc078d980e141d87a31ed77d962bdbdbd78f868e09a9"
 metafile = true
 
 [[files]]
 file = "mods/adc_core.pw.toml"
-hash = "db8337ed4694cdcefb34384edf5b432adcefb70c1367ae1031409e88291efde4"
+hash = "0d2ca31bdb626dc436ee85e49ff291ce2847c902acd41e11ae568e727a82f5fa"
 metafile = true
 
 [[files]]
 file = "mods/adc_dungeons.pw.toml"
-hash = "7f7e7bee67df012776452eb9b82247b6b3862e3153fe85a485b8a130228feea8"
+hash = "0d59da2b6eb17b82524db9a1bdd29ca193a9847564906a08c3ad1261d30568c5"
 metafile = true
 
 [[files]]
 file = "mods/adc_loot.pw.toml"
-hash = "4713bb6ab3a2f5f998f9a667f62363bb3bc0a011cc45cf7eb60efe9d49d0756c"
+hash = "db89762ef96aa1fdf4a27d52c4fd640a2b7937706d8c1c642833a31e7f79fbc4"
 metafile = true
 
 [[files]]

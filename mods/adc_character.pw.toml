@@ -1,8 +1,8 @@
 name = "Another Dungeon Crawler: Character"
-filename = "adc_character-0.1.0.jar"
+filename = "adc_character-0.1.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Veyxfreeze/adc-modpack/releases/download/v0.1.0/adc_character-0.1.0.jar"
+url = "https://github.com/Veyxfreeze/adc-modpack/releases/download/v0.1.1/adc_character-0.1.1.jar"
 hash-format = "sha256"
-hash = "90df147213337e699be4df20656344f0e92909c778ae783670c603a5a1b0593d"
+hash = "63d917be2db82163292ac5d89b22ac9d368b6b9409fee9d66b2289fd0968e56b"

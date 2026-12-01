@@ -1,8 +1,8 @@
 name = "Another Dungeon Crawler: Core"
-filename = "adc_core-0.1.0.jar"
+filename = "adc_core-0.1.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Veyxfreeze/adc-modpack/releases/download/v0.1.0/adc_core-0.1.0.jar"
+url = "https://github.com/Veyxfreeze/adc-modpack/releases/download/v0.1.1/adc_core-0.1.1.jar"
 hash-format = "sha256"
-hash = "7d85e54e0469f26806e944106d1cf157392662a25bb7fa9b03b74750941a11df"
+hash = "159f171eefcf8b9a94796b0f67179439a1d75b5a30af42a4952eedf988ea65c2"

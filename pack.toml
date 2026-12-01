@@ -1,12 +1,12 @@
 name = "Another Dungeon Crawler"
 author = "LuxUmbra"
-version = "0.1.0"
+version = "0.1.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "48775ae4eba1be05dc942ed383039eb04bb858d34072697c8f1a686a21caba39"
+hash = "4c74834a0b2fd2c9840ee9eaaed054750f4265b07c5bb913cacdf5d870130fec"
 
 [versions]
 minecraft = "26.3"
